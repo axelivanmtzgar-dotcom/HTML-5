@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>24. Martínez García Axel Iván — Robots</title>
+    <style>
+        /* CSS INTEGRADO */
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;400&display=swap');
+
+        body {
+            background-color: #050505;
+            color: #d1d1d1;
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #111;
+            padding: 2rem;
+            text-align: center;
+            border-bottom: 3px solid #00f2ff;
+            position: sticky;
+            top: 0;
+        }
+
+        header h1 {
+            font-family: 'Orbitron', sans-serif;
+            color: #00f2ff;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover { color: #00f2ff; }
+
+        main { max-width: 800px; margin: 0 auto; padding: 20px; }
+
+        section { padding: 50px 0; border-bottom: 1px solid #222; }
+
+        h2 { color: #00f2ff; font-family: 'Orbitron', sans-serif; }
+
+        img {
+            width: 100%;
+            border-radius: 10px;
+            border: 2px solid #333;
+            margin: 15px 0;
+            transition: 0.4s;
+        }
+
+        img:hover { transform: scale(1.02); border-color: #00f2ff; }
+
+        footer { text-align: center; padding: 30px; font-size: 0.8rem; color: #555; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Robótica Avanzada</h1>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#que-es">¿Qué es?</a></li>
+                <li><a href="#tipos">Tipos</a></li>
+                <li><a href="#galeria">Proyectos</a></li>
+                <li><a href="#opinion">Opinión</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio">
+            <h2>El Futuro Automático</h2>
+            <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=800" alt="Robot humanoide">
+            <p>Bienvenidos al mundo de la robótica. Esta disciplina combina ingeniería mecánica, electrónica y sistemas de control para crear máquinas capaces de realizar tareas complejas con precisión milimétrica.</p>
+        </section>
+
+        <section id="que-es">
+            <h2>¿Qué es la Robótica?</h2>
+            <img src="https://images.unsplash.com/photo-1535378917042-10a22c95931a?w=800" alt="Brazo robótico">
+            <p>Es la rama de la ingeniería que se ocupa del diseño, construcción, operación y uso de robots. Su objetivo principal es automatizar procesos que son difíciles, peligrosos o monótonos para el ser humano.</p>
+        </section>
+
+        <section id="tipos">
+            <h2>Clasificación de Robots</h2>
+            <article>
+                <h3>Robots Industriales y de Servicio</h3>
+                <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=800" alt="Robot de ensamblaje">
+                <p>Existen robots dedicados al ensamblaje en fábricas, robots para exploración espacial y robots de servicio médico que asisten en cirugías complejas.</p>
+            </article>
+        </section>
+
+        <section id="galeria">
+            <h2>Proyectos Tecnológicos</h2>
+            <img src="https://images.unsplash.com/photo-1596495578065-6e0763fa1178?w=800" alt="Componentes robóticos">
+            <p>La creación de un robot implica el desarrollo de hardware (motores y sensores) y software (código de control). La integración de ambos permite que la máquina interactúe con el mundo físico.</p>
+        </section>
+
+        <section id="opinion">
+            <h2>El Impacto Social</h2>
+            <img src="https://images.unsplash.com/photo-1507413245164-6160d8298b31?w=800" alt="IA y robot">
+            <p>En mi opinión, la robótica no busca reemplazar al hombre, sino ampliar sus capacidades. Es una herramienta poderosa para el progreso científico y la resolución de problemas globales.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Proyecto de Programación 2026 | Martínez García Axel Iván</p>
+    </footer>
+
+    <script>
+        // JS INTEGRADO: Scroll suave
+        document.querySelectorAll('nav a').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+    </script>
+</body>
+</html>
